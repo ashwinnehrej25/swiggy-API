@@ -106,6 +106,7 @@ src
     "orderStatus": "PLACED"
 }
 ```
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/12efd297-6150-4f38-8d75-7e521260b63e" />
 
 ---
 
@@ -119,6 +120,7 @@ src
     "paymentStatus": "SUCCESS"
 }
 ```
+<img width="1918" height="1073" alt="image" src="https://github.com/user-attachments/assets/950d8755-1030-48dc-88bd-22128b0a9911" />
 
 ---
 
